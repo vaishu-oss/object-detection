@@ -1,4 +1,4 @@
-# 🎯 Spot-It
+# 🎯 Object Detection
 
 Spot-It is an object detection app that identifies and locates objects in images, videos and live webcam feeds. It uses **YOLOv8** for detection and **OpenCV** for image and video processing.
 
